@@ -38,7 +38,7 @@ class InlineWildcardGenerator:
             rng = random.Random(seed)
 
             if random_mix:
-                count_to_pick = min(len(options), random.randint(1, mix_count))
+                count_to_pick = min(len(options), rng.randint(1, mix_count))
             else:
                 count_to_pick = min(len(options), mix_count)
             
